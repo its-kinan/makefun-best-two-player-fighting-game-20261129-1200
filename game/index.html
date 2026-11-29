@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember vs Tide — Two-Player Rooftop Brawl</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #160a2e; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: Arial, sans-serif; }
+  #wrap { text-align: center; }
+  canvas { display: block; width: 1280px; max-width: 96vw; height: auto; border: 3px solid #4a2f6e; border-radius: 8px; box-shadow: 0 12px 48px rgba(0,0,0,0.6); background: #2b1055; }
+  #hint { color: #cfc4e8; font-size: 13px; margin-top: 10px; }
+  #hint b { color: #ffd23e; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint"><b>EMBER vs TIDE</b> — a two-player fighting game. P1: A/D W S F G H &nbsp;·&nbsp; P2: arrows , . / &nbsp;·&nbsp; ENTER starts, R rematches.</div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/rng.js"></script>
+<script src="src/fighters.js"></script>
+<script src="src/physics.js"></script>
+<script src="src/input.js"></script>
+<script src="src/render.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/game.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
